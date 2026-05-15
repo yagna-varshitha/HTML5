@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML5 Portfolio</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial,sans-serif;
+    }
+
+    body{
+      background:#f4f4f4;
+      color:#333;
+    }
+
+    header{
+      background:#0077ff;
+      color:white;
+      padding:20px;
+      text-align:center;
+    }
+
+    nav{
+      background:#0056b3;
+      padding:10px;
+      text-align:center;
+    }
+
+    nav a{
+      color:white;
+      margin:0 15px;
+      text-decoration:none;
+      font-weight:bold;
+    }
+
+    section{
+      padding:30px;
+      margin:20px;
+      background:white;
+      border-radius:10px;
+      box-shadow:0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2{
+      margin-bottom:15px;
+      color:#0077ff;
+    }
+
+    .skills span{
+      display:inline-block;
+      background:#0077ff;
+      color:white;
+      padding:8px 15px;
+      margin:5px;
+      border-radius:20px;
+    }
+
+    form input,
+    form textarea{
+      width:100%;
+      padding:10px;
+      margin-top:10px;
+      border:1px solid #ccc;
+      border-radius:5px;
+    }
+
+    form button{
+      margin-top:15px;
+      padding:10px 20px;
+      background:#0077ff;
+      color:white;
+      border:none;
+      border-radius:5px;
+      cursor:pointer;
+    }
+
+    footer{
+      text-align:center;
+      padding:20px;
+      background:#222;
+      color:white;
+      margin-top:20px;
+    }
+
+    @media(max-width:768px){
+      nav a{
+        display:block;
+        margin:10px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Your Name</h1>
+  <p>HTML5 Frontend Developer</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About Me</h2>
+  <article>
+    <p>
+      I developed this responsive portfolio webpage using HTML5, CSS3,
+      and basic web development concepts. The project demonstrates
+      semantic HTML5 elements, responsive design, and form handling.
+    </p>
+  </article>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+
+  <div class="skills">
+    <span>HTML5</span>
+    <span>CSS3</span>
+    <span>JavaScript</span>
+    <span>Responsive Design</span>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Form</h2>
+
+  <form>
+    <input type="text" placeholder="Enter your name" required>
+
+    <input type="email" placeholder="Enter your email" required>
+
+    <textarea rows="5" placeholder="Your message"></textarea>
+
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2025 HTML5 Portfolio Project</p>
+</footer>
+
+</body>
+</html>
